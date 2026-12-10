@@ -23,6 +23,7 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           bundler-cache: true
+          ruby-version: "3.3"
       - id: pages
         uses: actions/configure-pages@v5
       - name: Build
