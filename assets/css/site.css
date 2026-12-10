@@ -79,7 +79,7 @@ p { margin: 0 0 1em; }
 .hero-pic { margin: 0; position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: end; }
 .hero-pic::before { content: ""; width: clamp(64px, 8vw, 104px); aspect-ratio: 650 / 1004; background: url("../brand/logo-vertical-mark.svg") center / contain no-repeat; align-self: start; }
 .hero-pic img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; box-shadow: 10px 10px 0 var(--red); }
-.hero-pic img.mascot { aspect-ratio: 1; object-fit: contain; box-shadow: none; border-radius: 50%; background: #fff; border: 3px solid var(--on-yellow); }
+.hero-pic img.portrait { aspect-ratio: auto; height: auto; object-fit: contain; box-shadow: none; border-radius: 0; }
 
 /* chi sono */
 .about-in { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); }
