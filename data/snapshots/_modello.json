@@ -1,0 +1,20 @@
+{
+  "month": "AAAA-MM",
+  "captured_at": "AAAA-MM-GG",
+  "window": { "days": 30, "start": "AAAA-MM-GG", "end": "AAAA-MM-GG" },
+  "platforms": {
+    "instagram": { "followers": null, "reach": null, "views": null, "interactions": null, "accounts_engaged": null, "likes": null, "comments": null, "saves": null, "shares": null, "profile_visits": null, "source": "", "notes": "" },
+    "facebook": { "followers": null, "reach": null, "views": null, "interactions": null, "source": "", "notes": "" },
+    "tiktok": { "followers": null, "video_views": null, "profile_views": null, "likes": null, "comments": null, "shares": null, "source": "", "notes": "" },
+    "youtube": { "subscribers": null, "views": null, "watch_time_hours": null, "avg_view_duration_s": null, "impressions": null, "ctr_pct": null, "likes": null, "comments": null, "shares": null, "source": "", "notes": "" },
+    "website": { "active_users": null, "views": null, "sessions": null, "avg_engagement_time_s": null, "source": "", "notes": "" },
+    "telegram": { "subscribers": null, "source": "", "notes": "" }
+  },
+  "audience": {
+    "instagram": { "age": {}, "gender": {}, "countries": [], "cities": [] },
+    "facebook": { "age": {}, "gender": {}, "countries": [], "cities": [] },
+    "tiktok": { "age": {}, "gender": {}, "countries": [], "cities": [] },
+    "youtube": { "age": {}, "gender": {}, "countries": [], "cities": [] },
+    "website": { "countries": [] }
+  }
+}

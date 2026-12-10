@@ -1,0 +1,31 @@
+title: Jeko · Media kit
+url: "https://jeko.net"
+baseurl: ""
+email: info@jeko.net
+author: Stefano "Jeko" Guglielmetti
+timezone: Europe/Rome
+
+# Profili (handle e link verificati da paginegiappe.it e dalle skill di pubblicazione)
+social:
+  instagram: { name: "Instagram", handle: "@amicojeko", url: "https://www.instagram.com/amicojeko" }
+  tiktok: { name: "TikTok", handle: "@amicojeko", url: "https://www.tiktok.com/@amicojeko" }
+  youtube: { name: "YouTube", handle: "@amicojeko", url: "https://youtube.com/amicojeko" }
+  facebook: { name: "Facebook", handle: "Amicojeko", url: "https://www.facebook.com/amicojeko" }
+  telegram: { name: "Telegram", handle: "@amicojeko_news", url: "https://t.me/amicojeko_news" }
+  website: { name: "paginegiappe.it", handle: "paginegiappe.it", url: "https://paginegiappe.it" }
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - scripts
+  - data
+  - _sorgenti
+  - .claude
+  - .ruby-version
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }

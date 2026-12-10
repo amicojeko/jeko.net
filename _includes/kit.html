@@ -1,0 +1,215 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign k = site.data.kit -%}
+{%- assign L = page.lang -%}
+{%- assign days = k.window.days | default: 28 -%}
+{%- assign hero_photo = site.data.photos | where: "hero", true | first -%}
+{%- assign about_photo = site.data.photos | where: "about", true | first -%}
+
+<section class="hero band" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="kicker">{{ t.hero.kicker }}</p>
+      <h1><span class="h1-jeko">Jeko</span><span class="h1-name">{{ t.hero.name_first }} {{ t.hero.name_last }}</span></h1>
+      <p class="tagline">{{ t.hero.tagline }}</p>
+      <p class="intro">{{ t.hero.intro }}</p>
+      <dl class="hero-figs">
+        {% if k.totals.instagram_followers %}<div><dt>{{ k.totals.instagram_followers.fmt[L] }}</dt><dd>{{ t.hero.ig_followers }}</dd></div>{% endif %}
+        {% if k.totals.instagram_views %}<div><dt>{{ k.totals.instagram_views.fmt[L] }}</dt><dd>{{ t.hero.ig_views | replace: "%DAYS%", days }}</dd></div>{% endif %}
+        {% if k.totals.community %}<div><dt>{{ k.totals.community.fmt[L] }}</dt><dd>{{ t.hero.community }}</dd></div>{% endif %}
+      </dl>
+      <p class="hero-cta">
+        <a class="btn btn-ink" href="mailto:{{ site.email }}">{{ t.hero.cta }} · {{ site.email }}</a>
+        {% if k.updated %}<span class="stamp">{{ t.hero.updated }} {{ k.updated[L] }}</span>{% endif %}
+      </p>
+    </div>
+    <figure class="hero-pic">
+      {% if hero_photo %}
+        <img src="{{ hero_photo.web | relative_url }}" srcset="{{ hero_photo.web_small | relative_url }} 800w, {{ hero_photo.web | relative_url }} 1600w" sizes="(min-width: 900px) 46vw, 92vw" width="{{ hero_photo.w }}" height="{{ hero_photo.h }}" alt="{{ hero_photo.alt[L] }}" fetchpriority="high">
+      {% else %}
+        <img class="mascot" src="{{ '/assets/img/jeko-mascotte.png' | relative_url }}" width="700" height="700" alt="">
+      {% endif %}
+    </figure>
+  </div>
+</section>
+
+<section class="about band" id="chi-sono">
+  <div class="wrap about-in">
+    <h2>{{ t.about.title }}</h2>
+    <div class="about-body">
+      {% for p in t.about.body %}<p>{{ p }}</p>{% endfor %}
+      <dl class="facts">{% for f in t.about.facts %}<div><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>{% endfor %}</dl>
+    </div>
+    <ul class="handles">
+      {% for s in site.social %}
+      <li><a href="{{ s[1].url }}" rel="me"><span class="h-net">{% if s[0] == 'website' %}{{ t.site_label }}{% else %}{{ s[1].name }}{% endif %}</span><span class="h-id">{{ s[1].handle }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% if k.platforms %}
+<section class="numbers band" id="numeri">
+  <div class="wrap">
+    <h2>{{ t.numbers.title }}</h2>
+    <p class="lede">{{ t.numbers.lede | replace: "%DAYS%", days | replace: "%START%", k.window.start_fmt[L] | replace: "%END%", k.window.end_fmt[L] }}</p>
+    <ol class="board">
+      {% for p in k.platforms %}
+      {%- assign soc = site.social[p.id] -%}
+      <li class="row row-{{ p.id }}{% if forloop.first %} row-main{% endif %}">
+        <div class="row-name">
+          {% if forloop.first %}<span class="main-tag">{{ t.numbers.main }}</span>{% endif %}
+          <h3>{{ p.name }}</h3>
+          <a href="{{ soc.url }}">{{ soc.handle }}</a>
+        </div>
+        <div class="row-head">
+          {% if p.headline %}
+          <span class="big">{{ p.headline.fmt[L] }}</span>
+          <span class="big-label">{{ t.numbers[p.headline.key] }}{% if p.headline.delta %} <b class="delta">{{ p.headline.delta.fmt[L] }}</b> <span class="muted">{{ t.numbers.vs_prev }}</span>{% endif %}</span>
+          {% endif %}
+        </div>
+        <dl class="row-stats">
+          {% for s in p.stats %}<div><dt>{{ t.numbers[s.key] }}</dt><dd>{{ s.fmt[L] }}</dd></div>{% endfor %}
+          {% if p.engagement %}<div class="er"><dt>{{ t.numbers.engagement }}</dt><dd>{{ p.engagement.fmt[L] }}</dd></div>{% endif %}
+        </dl>
+        <p class="row-src">{{ t.numbers.source }}: {{ p.source }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+    <details class="method">
+      <summary>{{ t.numbers.method_title }}</summary>
+      <p>Instagram, Facebook: {{ t.numbers.method.reach | replace: "%DAYS%", days }}.<br>TikTok, YouTube: {{ t.numbers.method.views | replace: "%DAYS%", days }}.</p>
+      <p>{{ t.numbers.method_notes }}</p>
+    </details>
+  </div>
+</section>
+{% endif %}
+
+{% if k.audience and k.audience.size > 0 %}
+<section class="audience band" id="pubblico">
+  <div class="wrap">
+    <h2>{{ t.audience.title }}</h2>
+    <p class="lede">{{ t.audience.lede }}</p>
+    <div class="aud-grid">
+      {% for a in k.audience %}
+      {%- assign pid = a[0] -%}{%- assign au = a[1] -%}
+      <article class="aud aud-{{ pid }}{% if forloop.first %} aud-main{% endif %}">
+        <h3>{% for p in k.platforms %}{% if p.id == pid %}{{ p.name }}{% endif %}{% endfor %}</h3>
+        {% if au.gender %}
+        <div class="aud-block">
+          <h4>{{ t.audience.gender }}</h4>
+          <div class="gender" aria-hidden="true">
+            {% for g in au.gender %}<span class="g g-{{ g[0] }}" style="flex-basis: {{ g[1].pct }}%"></span>{% endfor %}
+          </div>
+          <ul class="gender-key">
+            {% for g in au.gender %}{% assign gk = g[0] %}<li class="k-{{ gk }}">{{ t.audience[gk] }} <b>{{ g[1].fmt[L] }}</b></li>{% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+        {% if au.age %}
+        <div class="aud-block">
+          <h4>{{ t.audience.age }}</h4>
+          <ul class="bars">
+            {% for b in au.age %}<li><span class="b-k">{{ b.range }}</span><span class="b-track"><span class="b-fill" style="width: {{ b.w }}%"></span></span><span class="b-v">{{ b.fmt[L] }}</span></li>{% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+        {% if au.countries %}
+        <div class="aud-block">
+          <h4>{{ t.audience.countries }}</h4>
+          <ol class="places">{% for c in au.countries %}<li><span>{{ c.name[L] }}</span><b>{{ c.fmt[L] }}</b></li>{% endfor %}</ol>
+        </div>
+        {% endif %}
+        {% if au.cities %}
+        <div class="aud-block">
+          <h4>{{ t.audience.cities }}</h4>
+          <ol class="places">{% for c in au.cities %}<li><span>{{ c.name }}</span><b>{{ c.fmt[L] }}</b></li>{% endfor %}</ol>
+        </div>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{%- assign pg = k.paginegiappe -%}
+{%- assign web = nil -%}{%- for p in k.platforms -%}{%- if p.id == 'website' -%}{%- assign web = p -%}{%- endif -%}{%- endfor -%}
+<section class="pg band" id="paginegiappe">
+  <div class="wrap pg-in">
+    <div class="pg-text">
+      <h2>{{ t.site.title }}</h2>
+      <p class="lede">{{ t.site.lede }}</p>
+      {% if web %}
+      <p class="pg-traffic"><b>{{ t.site.traffic | replace: "%DAYS%", days }}</b>
+        {% if web.headline %}<span><em>{{ web.headline.fmt[L] }}</em> {{ t.numbers.active_users }}</span>{% endif %}
+        {% for s in web.stats %}<span><em>{{ s.fmt[L] }}</em> {{ t.numbers[s.key] | downcase }}</span>{% endfor %}
+      </p>
+      {% endif %}
+      <p><a class="btn btn-paper" href="https://paginegiappe.it">{{ t.site.visit }}</a></p>
+    </div>
+    {% if pg.recipes %}
+    <dl class="pg-counts">
+      <div><dt>{{ pg.recipes }}</dt><dd>{{ t.site.recipes }}</dd></div>
+      <div><dt>{{ pg.ingredient_guides }}</dt><dd>{{ t.site.ingredient_guides }}</dd></div>
+      <div><dt>{{ pg.shops }}</dt><dd>{{ t.site.shops }}</dd></div>
+      <div><dt>{{ pg.articles }}</dt><dd>{{ t.site.articles }}</dd></div>
+      <div><dt>{{ pg.tool_guides }}</dt><dd>{{ t.site.tool_guides }}</dd></div>
+      <div><dt>{{ pg.since }}</dt><dd>{{ t.site.since }}</dd></div>
+    </dl>
+    {% endif %}
+  </div>
+</section>
+
+<section class="formats band" id="collaborazioni">
+  <div class="wrap">
+    <h2>{{ t.formats.title }}</h2>
+    <p class="lede">{{ t.formats.lede }}</p>
+    <ul class="tags">
+      {% for f in t.formats.items %}
+      <li class="tag">
+        <span class="tag-jp" lang="ja" aria-hidden="true">{{ f.jp }}</span>
+        <h3>{{ f.name }}</h3>
+        <p class="tag-where">{{ f.where }}</p>
+        <p>{{ f.body }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="note">{{ t.formats.note }}</p>
+
+    {% assign collabs = site.data.collaborations %}
+    {% if collabs and collabs.size > 0 %}
+    <h3 class="sub">{{ t.collabs.title }}</h3>
+    <ul class="collabs">
+      {% for c in collabs %}
+      <li><a href="{{ c.url }}"><b>{{ c.brand }}</b> <span>{{ c.what[L] }}</span> <span class="muted">{{ c.year }}</span></a>{% if c.result %}<p>{{ c.result[L] }}</p>{% endif %}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</section>
+
+<section class="press band" id="foto">
+  <div class="wrap press-in">
+    <div>
+      <h2>{{ t.photos.title }}</h2>
+      <p class="lede">{{ t.photos.lede }}</p>
+      {% if site.data.photos.size > 0 %}<p><a class="btn btn-ink" href="{{ page.photos_url | relative_url }}">{{ t.photos.all }}</a></p>{% else %}<p class="muted">{{ t.photos.empty }}</p>{% endif %}
+    </div>
+    {% if site.data.photos.size > 0 %}
+    <ul class="press-strip">
+      {% for ph in site.data.photos limit: 4 %}
+      <li><a href="{{ page.photos_url | relative_url }}#{{ ph.id }}"><img src="{{ ph.thumb | relative_url }}" width="{{ ph.tw }}" height="{{ ph.th }}" alt="{{ ph.alt[L] }}" loading="lazy"></a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</section>
+
+<section class="contact band" id="contatti">
+  <div class="wrap contact-in">
+    <h2>{{ t.contact.title }}</h2>
+    <p>{{ t.contact.body }}</p>
+    <p class="mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p><button class="btn btn-line" type="button" onclick="window.print()">{{ t.contact.print }}</button></p>
+  </div>
+</section>

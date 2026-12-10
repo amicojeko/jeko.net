@@ -1,0 +1,32 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign L = page.lang -%}
+{%- assign home = '/' -%}{%- if L == 'en' -%}{%- assign home = '/en/' -%}{%- endif -%}
+<section class="gallery-head band">
+  <div class="wrap">
+    <p><a href="{{ home | relative_url }}">← {{ t.photos.back }}</a></p>
+    <h1 style="font-size: clamp(40px, 6vw, 72px); margin-bottom: 16px;">{{ t.photos.title }}</h1>
+    <p class="lede">{{ t.photos.lede }}</p>
+    {% if site.data.photos.size > 0 %}<p><a class="btn btn-ink" href="{{ '/assets/photos/jeko-foto-stampa.zip' | relative_url }}" download>{{ t.photos.download_all }}</a></p>{% endif %}
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    {% if site.data.photos.size > 0 %}
+    <ul class="gallery">
+      {% for ph in site.data.photos %}
+      <li id="{{ ph.id }}">
+        <figure style="margin: 0;">
+          <a href="{{ ph.hires | relative_url }}"><img src="{{ ph.web_small | relative_url }}" width="{{ ph.w }}" height="{{ ph.h }}" alt="{{ ph.alt[L] }}" loading="lazy"></a>
+          <figcaption>
+            {% if ph.caption[L] %}{{ ph.caption[L] }}{% endif %}
+            <span class="dl"><a href="{{ ph.hires | relative_url }}" download>{{ t.photos.download }}</a> <span>{{ ph.hires_w }} × {{ ph.hires_h }} px</span> {% if ph.credit %}<span>{{ t.photos.credit }}: {{ ph.credit }}</span>{% endif %}</span>
+          </figcaption>
+        </figure>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="lede">{{ t.photos.empty }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    {% endif %}
+  </div>
+</section>

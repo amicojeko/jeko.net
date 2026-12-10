@@ -1,0 +1,266 @@
+{
+  "month": "2026-12",
+  "captured_at": "2026-12-10",
+  "window": {
+    "days": 30,
+    "start": "2026-11-10",
+    "end": "2026-12-09"
+  },
+  "platforms": {
+    "instagram": {
+      "followers": 128309,
+      "reach": 1167085,
+      "views": 2382130,
+      "interactions": 152122,
+      "accounts_engaged": 95808,
+      "likes": null,
+      "comments": null,
+      "saves": null,
+      "shares": null,
+      "profile_visits": 29189,
+      "source": "Instagram › Dashboard per professionisti › Insight sull'account (ultimi 30 giorni)",
+      "notes": "Visualizzazioni: solo quelle su Instagram (2.382.130); la dashboard ne conta altre 789.386 su Facebook, escluse per non contarle due volte. Reach = 'Visualizzatori'. Il dettaglio mi piace/commenti/salvataggi/condivisioni non è mostrato sul web."
+    },
+    "facebook": {
+      "followers": 24570,
+      "reach": 663739,
+      "views": 1314617,
+      "interactions": 20643,
+      "source": "Meta Business Suite › Insight › Panoramica (Facebook, ultimi 30 giorni)",
+      "notes": "Views e interazioni = somma delle serie giornaliere mostrate dalla dashboard (totali 1,3 Mln e 20,6K). Reach = 'Viewers' 663.739. Follower da Insight › Pubblico."
+    },
+    "tiktok": {
+      "followers": 35000,
+      "video_views": 123000,
+      "profile_views": 1300,
+      "likes": 6800,
+      "comments": 118,
+      "shares": 621,
+      "source": "TikTok Studio › Analitica › Panoramica e Follower (10 nov – 9 dic)",
+      "notes": "Follower, visualizzazioni video, visite al profilo e mi piace arrotondati dalla dashboard (35K, 123K, 1,3K, 6,8K)."
+    },
+    "youtube": {
+      "subscribers": 22593,
+      "views": 339231,
+      "watch_time_hours": 3881.1,
+      "avg_view_duration_s": 72,
+      "impressions": 314393,
+      "ctr_pct": 6.6,
+      "likes": 10695,
+      "comments": 195,
+      "shares": 1707,
+      "source": "YouTube Studio › Analytics › Modalità avanzata (10 nov – 9 dic)",
+      "notes": "Iscritti totali dalla panoramica del canale."
+    },
+    "website": {
+      "active_users": 2751,
+      "views": 19872,
+      "sessions": null,
+      "avg_engagement_time_s": 93,
+      "source": "Google Analytics 4 › paginegiappe.it › Pagine e schermate (10 nov – 9 dic)",
+      "notes": "GA4 misura solo i visitatori che accettano i cookie di analisi."
+    },
+    "telegram": {
+      "subscribers": 342,
+      "source": "t.me/amicojeko_news (pagina pubblica del canale)",
+      "notes": ""
+    }
+  },
+  "audience": {
+    "instagram": {
+      "age": {
+        "18-24": 6.2,
+        "25-34": 37.3,
+        "35-44": 31.5,
+        "45-54": 15.9,
+        "55-64": 6.7,
+        "65+": 2.4
+      },
+      "gender": {
+        "women": 39.9,
+        "men": 60.1
+      },
+      "countries": [
+        {
+          "code": "IT",
+          "pct": 90.7
+        },
+        {
+          "code": "GB",
+          "pct": 1.3
+        },
+        {
+          "code": "CH",
+          "pct": 1.2
+        },
+        {
+          "code": "ES",
+          "pct": 1.1
+        },
+        {
+          "code": "DE",
+          "pct": 0.9
+        }
+      ],
+      "cities": [
+        {
+          "name": "Roma",
+          "pct": 10.1
+        },
+        {
+          "name": "Milano",
+          "pct": 6.9
+        },
+        {
+          "name": "Torino",
+          "pct": 3.7
+        },
+        {
+          "name": "Bologna",
+          "pct": 2.0
+        },
+        {
+          "name": "Firenze",
+          "pct": 1.7
+        }
+      ],
+      "source": "Meta Business Suite › Insight › Pubblico (follower Instagram)"
+    },
+    "tiktok": {
+      "age": {
+        "18-24": 14.3,
+        "25-34": 36.8,
+        "35-44": 22.3,
+        "45-54": 16.9,
+        "55+": 9.7
+      },
+      "gender": {
+        "women": 49.0,
+        "men": 51.0
+      },
+      "countries": [
+        {
+          "code": "IT",
+          "pct": 76.5
+        },
+        {
+          "code": "FR",
+          "pct": 6.0
+        },
+        {
+          "code": "CH",
+          "pct": 1.2
+        }
+      ],
+      "cities": [],
+      "source": "TikTok Studio › Analitica › Follower"
+    },
+    "youtube": {
+      "age": {
+        "13-17": 2.9,
+        "18-24": 10.5,
+        "25-34": 36.4,
+        "35-44": 23.4,
+        "45-54": 13.7,
+        "55-64": 8.6,
+        "65+": 4.6
+      },
+      "gender": {
+        "women": 19.9,
+        "men": 80.0
+      },
+      "countries": [
+        {
+          "code": "IT",
+          "pct": 88.6
+        },
+        {
+          "code": "CH",
+          "pct": 1.3
+        },
+        {
+          "code": "DE",
+          "pct": 1.1
+        },
+        {
+          "code": "GB",
+          "pct": 0.6
+        },
+        {
+          "code": "ES",
+          "pct": 0.6
+        }
+      ],
+      "cities": [],
+      "source": "YouTube Studio › Analytics › Pubblico (visualizzazioni, ultimi 28 giorni: la scheda non permette altri periodi)"
+    },
+    "facebook": {
+      "age": {
+        "18-24": 0.4,
+        "25-34": 13.4,
+        "35-44": 29.9,
+        "45-54": 28.4,
+        "55-64": 18.6,
+        "65+": 9.3
+      },
+      "gender": {
+        "women": 44.9,
+        "men": 55.1
+      },
+      "countries": [
+        {
+          "code": "IT",
+          "pct": 90.5
+        },
+        {
+          "code": "CH",
+          "pct": 1.1
+        },
+        {
+          "code": "GB",
+          "pct": 1.0
+        },
+        {
+          "code": "DE",
+          "pct": 0.9
+        },
+        {
+          "code": "ES",
+          "pct": 0.8
+        }
+      ],
+      "cities": [
+        {
+          "name": "Roma",
+          "pct": 7.7
+        },
+        {
+          "name": "Milano",
+          "pct": 3.1
+        },
+        {
+          "name": "Torino",
+          "pct": 2.2
+        },
+        {
+          "name": "Napoli",
+          "pct": 1.6
+        },
+        {
+          "name": "Genova",
+          "pct": 1.4
+        }
+      ],
+      "source": "Meta Business Suite › Insight › Pubblico (follower Facebook)"
+    }
+  },
+  "paginegiappe": {
+    "recipes": 105,
+    "ingredient_guides": 39,
+    "tool_guides": 17,
+    "shops": 199,
+    "articles": 26,
+    "since": 2020,
+    "source": "paginegiappe-knowledge.json (2026-12-08)"
+  }
+}

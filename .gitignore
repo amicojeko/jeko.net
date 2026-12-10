@@ -1,0 +1,11 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+.bundle/
+# originali (logo, foto in alta risoluzione): restano solo in locale
+_sorgenti/
+# screenshot di lavoro della skill mensile
+data/screenshots/
+.claude/settings.local.json

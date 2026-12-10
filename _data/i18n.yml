@@ -1,0 +1,242 @@
+# Tutti i testi del sito, in italiano e in inglese.
+# Le pagine scelgono la lingua con `lang:` nel front matter.
+
+it:
+  lang_name: Italiano
+  site_label: Sito
+  other_lang: { code: en, label: EN, title: "English version" }
+  meta_title: "Jeko · Media kit · cucina giapponese casalinga in italiano"
+  meta_description: "Media kit di Stefano “Jeko” Guglielmetti, autore di Pagine Giappe: numeri aggiornati di Instagram, TikTok, YouTube, Facebook e paginegiappe.it, pubblico, formati di collaborazione e foto per la stampa."
+  nav: { numbers: Numeri, audience: Pubblico, site: Pagine Giappe, formats: Collaborazioni, photos: Foto, contact: Contatti }
+  hero:
+    kicker: Media kit
+    name_first: Stefano
+    name_last: Guglielmetti
+    tagline: "Cucina casalinga giapponese, spiegata in italiano."
+    intro: "Ricette da casa e da izakaya, ingredienti, strumenti e negozi: tutto provato ai fornelli, raccontato in video sui social e raccolto su paginegiappe.it."
+    ig_followers: "follower su Instagram"
+    ig_views: "visualizzazioni su Instagram negli ultimi %DAYS% giorni"
+    community: "follower in totale su Instagram, TikTok, YouTube, Facebook e Telegram"
+    cta: Scrivimi
+    updated: "Dati aggiornati al"
+  about:
+    title: Chi sono
+    body:
+      - "Sono Stefano Guglielmetti, per tutti Jeko. Cucino giapponese a casa da anni e dal 2020 raccolgo quello che imparo su Pagine Giappe, un taccuino di cucina giapponese in italiano."
+      - "Studio sui libri, mi confronto con maestri straordinari e rifaccio ogni piatto finché non torna. Niente fusion e niente all you can eat: cucina casalinga e da izakaya, spiegata passo passo con foto e video, con le dosi giuste e gli ingredienti che si trovano davvero in Italia."
+      - "Nella vita sono un nerd impenitente: il sito, gli strumenti e i flussi di pubblicazione li costruisco io."
+    facts:
+      - { k: "Dal", v: "2020" }
+      - { k: "Lingua", v: "Italiano" }
+      - { k: "Base", v: "Italia" }
+  numbers:
+    title: I numeri, piattaforma per piattaforma
+    lede: "Follower ad oggi; copertura, visualizzazioni e interazioni negli ultimi %DAYS% giorni (%START% – %END%). Numeri letti dagli strumenti di analisi delle piattaforme, non stimati."
+    followers: follower
+    subscribers: iscritti
+    active_users: utenti attivi
+    reach: Copertura
+    views: Visualizzazioni
+    video_views: Visualizzazioni video
+    profile_views: Visite al profilo
+    interactions: Interazioni
+    accounts_engaged: Account che hanno interagito
+    profile_visits: Visite al profilo
+    main: Piattaforma principale
+    likes: Mi piace
+    sessions: Sessioni
+    watch_time_hours: Ore di visualizzazione
+    avg_view_duration: Durata media visualizzazione
+    avg_engagement_time: Tempo medio di coinvolgimento
+    engagement: Engagement rate
+    vs_prev: rispetto al mese prima
+    method_title: Come calcolo l’engagement rate
+    method:
+      reach: "interazioni ÷ copertura nella finestra di %DAYS% giorni"
+      views: "(mi piace + commenti + condivisioni) ÷ visualizzazioni nella finestra di %DAYS% giorni"
+    method_notes: "Le visualizzazioni di Instagram sono solo quelle avvenute su Instagram: i reel condivisi anche su Facebook contano nella riga di Facebook. Alcuni valori di TikTok sono arrotondati dalla piattaforma. I dati demografici di YouTube si riferiscono agli ultimi 28 giorni."
+    source: Fonte
+  audience:
+    title: Chi mi segue
+    lede: "Dati demografici dichiarati dalle piattaforme, in percentuale sul pubblico di ciascun profilo."
+    age: Età
+    gender: Genere
+    women: Donne
+    men: Uomini
+    other: Altro
+    countries: Paesi principali
+    cities: Città principali
+  site:
+    title: Pagine Giappe
+    lede: "Il cuore del progetto è paginegiappe.it: un sito che resta. Ogni ricetta ha la sua pagina, i suoi dati strutturati per Google e il link al video. Una collaborazione qui continua a portare lettori anche mesi dopo l’uscita."
+    recipes: ricette provate
+    ingredient_guides: guide agli ingredienti
+    tool_guides: guide agli strumenti
+    shops: negozi giapponesi e asiatici mappati in Italia
+    articles: articoli e storie
+    since: "online dal"
+    visit: Visita paginegiappe.it
+    traffic: "Ultimi %DAYS% giorni"
+  formats:
+    title: Come possiamo lavorare insieme
+    lede: "Ogni formato nasce da come pubblico già: una ricetta vera, girata e montata da me, che esce insieme su tutti i canali. Tariffe, disponibilità e pacchetti su richiesta."
+    items:
+      - name: Video ricetta
+        jp: 動画
+        where: "Instagram Reel · TikTok · YouTube Short · Facebook"
+        body: "Una ricetta in verticale con il prodotto in uso, sottotitoli e copertina dedicata, pubblicata insieme sui quattro canali."
+      - name: Video lungo
+        jp: 長編
+        where: YouTube
+        body: "Una ricetta o un tema approfondito, con il tempo per spiegare tecnica, ingredienti e varianti."
+      - name: Ricetta su Pagine Giappe
+        jp: 記事
+        where: paginegiappe.it
+        body: "Pagina ricetta completa, con dosi, passaggi, foto, video incorporato e dati strutturati per i motori di ricerca. Resta online e continua a essere trovata."
+      - name: Guida a un ingrediente o a uno strumento
+        jp: 食材
+        where: paginegiappe.it
+        body: "Cos’è, come si usa, dove si compra in Italia, con le ricette del sito che lo usano."
+      - name: Annuncio al canale
+        jp: 便り
+        where: Telegram
+        body: "Ogni uscita arriva anche agli iscritti del canale Telegram @amicojeko_news."
+    note: "Contenuti sponsorizzati sempre dichiarati (#adv)."
+  collabs:
+    title: Collaborazioni
+  photos:
+    title: Foto per la stampa
+    lede: "Ritratti e foto dei piatti in alta risoluzione, liberi per articoli e materiali di comunicazione che parlano di me o di Pagine Giappe. Citare il credito indicato."
+    all: Vedi tutte le foto
+    download: Scarica in alta risoluzione
+    download_all: Scarica tutte (zip)
+    credit: Credito
+    empty: "Le foto per la stampa arrivano a breve. Nel frattempo scrivimi e te le mando."
+    back: Torna al media kit
+  contact:
+    title: Parliamone
+    body: "Per collaborazioni, tariffe, disponibilità e richieste stampa scrivi a"
+    print: Salva in PDF
+  footer:
+    rights: "Testi e foto © Stefano Guglielmetti."
+    updated: "Numeri aggiornati ogni mese. Ultimo aggiornamento:"
+
+en:
+  lang_name: English
+  site_label: Website
+  other_lang: { code: it, label: IT, title: "Versione italiana" }
+  meta_title: "Jeko · Media kit · Japanese home cooking in Italian"
+  meta_description: "Media kit of Stefano “Jeko” Guglielmetti, creator of Pagine Giappe: up-to-date Instagram, TikTok, YouTube, Facebook and paginegiappe.it numbers, audience, collaboration formats and press photos."
+  nav: { numbers: Numbers, audience: Audience, site: Pagine Giappe, formats: Work with me, photos: Photos, contact: Contact }
+  hero:
+    kicker: Media kit
+    name_first: Stefano
+    name_last: Guglielmetti
+    tagline: "Japanese home cooking, explained in Italian."
+    intro: "Home-style and izakaya recipes, ingredients, tools and shops: all tested in my kitchen, told in videos on social media and collected on paginegiappe.it."
+    ig_followers: "followers on Instagram"
+    ig_views: "views on Instagram in the last %DAYS% days"
+    community: "followers in total across Instagram, TikTok, YouTube, Facebook and Telegram"
+    cta: Get in touch
+    updated: "Numbers updated on"
+  about:
+    title: About me
+    body:
+      - "I’m Stefano Guglielmetti, Jeko to everyone. I’ve been cooking Japanese food at home for years, and since 2020 I’ve been collecting what I learn on Pagine Giappe, a Japanese cooking notebook written in Italian."
+      - "I study from books, learn from remarkable teachers and remake every dish until it’s right. No fusion and no all-you-can-eat: home and izakaya cooking, explained step by step with photos and video, with real quantities and ingredients you can actually find in Italy."
+      - "In everyday life I’m an unrepentant nerd: I build the website, the tools and the publishing workflows myself."
+    facts:
+      - { k: "Since", v: "2020" }
+      - { k: "Language", v: "Italian" }
+      - { k: "Based in", v: "Italy" }
+  numbers:
+    title: The numbers, platform by platform
+    lede: "Followers as of today; reach, views and interactions over the last %DAYS% days (%START% – %END%). Read from each platform’s own analytics, never estimated."
+    followers: followers
+    subscribers: subscribers
+    active_users: active users
+    reach: Reach
+    views: Views
+    video_views: Video views
+    profile_views: Profile views
+    interactions: Interactions
+    accounts_engaged: Accounts engaged
+    profile_visits: Profile visits
+    main: Main platform
+    likes: Likes
+    sessions: Sessions
+    watch_time_hours: Watch time (hours)
+    avg_view_duration: Average view duration
+    avg_engagement_time: Average engagement time
+    engagement: Engagement rate
+    vs_prev: vs previous month
+    method_title: How I calculate engagement rate
+    method:
+      reach: "interactions ÷ reach over the %DAYS%-day window"
+      views: "(likes + comments + shares) ÷ views over the %DAYS%-day window"
+    method_notes: "Instagram views only count views on Instagram: reels also shared to Facebook are counted in the Facebook row. Some TikTok values are rounded by the platform. YouTube demographics refer to the last 28 days."
+    source: Source
+  audience:
+    title: Who follows me
+    lede: "Demographics as reported by each platform, as a share of that profile’s audience."
+    age: Age
+    gender: Gender
+    women: Women
+    men: Men
+    other: Other
+    countries: Top countries
+    cities: Top cities
+  site:
+    title: Pagine Giappe
+    lede: "The heart of the project is paginegiappe.it, a site that lasts. Every recipe has its own page, structured data for Google and a link to the video. A collaboration here keeps bringing readers months after it goes live."
+    recipes: tested recipes
+    ingredient_guides: ingredient guides
+    tool_guides: kitchen tool guides
+    shops: Japanese and Asian shops mapped across Italy
+    articles: articles and stories
+    since: "online since"
+    visit: Visit paginegiappe.it
+    traffic: "Last %DAYS% days"
+  formats:
+    title: How we can work together
+    lede: "Every format comes from the way I already publish: a real recipe, shot and edited by me, released on every channel at once. Rates, availability and packages on request."
+    items:
+      - name: Recipe video
+        jp: 動画
+        where: "Instagram Reel · TikTok · YouTube Short · Facebook"
+        body: "A vertical recipe with your product in use, subtitles and a dedicated cover, released on all four channels together."
+      - name: Long-form video
+        jp: 長編
+        where: YouTube
+        body: "An in-depth recipe or topic, with time to explain technique, ingredients and variations."
+      - name: Recipe on Pagine Giappe
+        jp: 記事
+        where: paginegiappe.it
+        body: "A full recipe page with quantities, steps, photos, embedded video and structured data for search engines. It stays online and keeps being found."
+      - name: Ingredient or tool guide
+        jp: 食材
+        where: paginegiappe.it
+        body: "What it is, how to use it, where to buy it in Italy, linked to the recipes on the site that use it."
+      - name: Channel announcement
+        jp: 便り
+        where: Telegram
+        body: "Every release also reaches the subscribers of the @amicojeko_news Telegram channel."
+    note: "Sponsored content is always disclosed (#adv)."
+  collabs:
+    title: Collaborations
+  photos:
+    title: Press photos
+    lede: "High-resolution portraits and food photos, free to use in articles and communication about me or Pagine Giappe. Please include the credit shown."
+    all: See all photos
+    download: Download high resolution
+    download_all: Download all (zip)
+    credit: Credit
+    empty: "Press photos are coming soon. In the meantime, write to me and I’ll send them over."
+    back: Back to the media kit
+  contact:
+    title: Let’s talk
+    body: "For collaborations, rates, availability and press requests, write to"
+    print: Save as PDF
+  footer:
+    rights: "Text and photos © Stefano Guglielmetti."
+    updated: "Numbers refreshed monthly. Last update:"

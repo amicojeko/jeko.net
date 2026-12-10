@@ -1,0 +1,931 @@
+{
+  "updated": {
+    "iso": "2026-12-10",
+    "it": "10 dicembre 2026",
+    "en": "10 December 2026"
+  },
+  "window": {
+    "days": 30,
+    "start": "2026-11-10",
+    "end": "2026-12-09",
+    "start_fmt": {
+      "it": "10 novembre 2026",
+      "en": "10 November 2026"
+    },
+    "end_fmt": {
+      "it": "9 dicembre 2026",
+      "en": "9 December 2026"
+    }
+  },
+  "totals": {
+    "community": {
+      "value": 210814,
+      "fmt": {
+        "it": "210,8K",
+        "en": "210.8K"
+      }
+    },
+    "social_views": {
+      "value": 4158978,
+      "fmt": {
+        "it": "4,2M",
+        "en": "4.2M"
+      }
+    },
+    "site_users": {
+      "key": "active_users",
+      "value": 2751,
+      "fmt": {
+        "it": "2.751",
+        "en": "2,751"
+      }
+    },
+    "instagram_followers": {
+      "key": "followers",
+      "value": 128309,
+      "fmt": {
+        "it": "128,3K",
+        "en": "128.3K"
+      }
+    },
+    "instagram_views": {
+      "key": "views",
+      "value": 2382130,
+      "fmt": {
+        "it": "2,4M",
+        "en": "2.4M"
+      }
+    }
+  },
+  "platforms": [
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "headline": {
+        "key": "followers",
+        "value": 128309,
+        "fmt": {
+          "it": "128,3K",
+          "en": "128.3K"
+        }
+      },
+      "stats": [
+        {
+          "key": "views",
+          "value": 2382130,
+          "fmt": {
+            "it": "2,4M",
+            "en": "2.4M"
+          }
+        },
+        {
+          "key": "reach",
+          "value": 1167085,
+          "fmt": {
+            "it": "1,2M",
+            "en": "1.2M"
+          }
+        },
+        {
+          "key": "interactions",
+          "value": 152122,
+          "fmt": {
+            "it": "152,1K",
+            "en": "152.1K"
+          }
+        },
+        {
+          "key": "accounts_engaged",
+          "value": 95808,
+          "fmt": {
+            "it": "95,8K",
+            "en": "95.8K"
+          }
+        },
+        {
+          "key": "profile_visits",
+          "value": 29189,
+          "fmt": {
+            "it": "29,2K",
+            "en": "29.2K"
+          }
+        }
+      ],
+      "engagement": {
+        "value": 13.03,
+        "method": "reach",
+        "fmt": {
+          "it": "13%",
+          "en": "13%"
+        }
+      },
+      "source": "Instagram › Dashboard per professionisti › Insight sull'account (ultimi 30 giorni)"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "headline": {
+        "key": "followers",
+        "value": 35000,
+        "fmt": {
+          "it": "35K",
+          "en": "35K"
+        }
+      },
+      "stats": [
+        {
+          "key": "video_views",
+          "value": 123000,
+          "fmt": {
+            "it": "123K",
+            "en": "123K"
+          }
+        },
+        {
+          "key": "profile_views",
+          "value": 1300,
+          "fmt": {
+            "it": "1.300",
+            "en": "1,300"
+          }
+        },
+        {
+          "key": "likes",
+          "value": 6800,
+          "fmt": {
+            "it": "6.800",
+            "en": "6,800"
+          }
+        }
+      ],
+      "engagement": {
+        "value": 6.13,
+        "method": "views",
+        "fmt": {
+          "it": "6,1%",
+          "en": "6.1%"
+        }
+      },
+      "source": "TikTok Studio › Analitica › Panoramica e Follower (10 nov – 9 dic)"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "headline": {
+        "key": "subscribers",
+        "value": 22593,
+        "fmt": {
+          "it": "22,6K",
+          "en": "22.6K"
+        }
+      },
+      "stats": [
+        {
+          "key": "views",
+          "value": 339231,
+          "fmt": {
+            "it": "339,2K",
+            "en": "339.2K"
+          }
+        },
+        {
+          "key": "watch_time_hours",
+          "value": 3881.1,
+          "fmt": {
+            "it": "3.881",
+            "en": "3,881"
+          }
+        },
+        {
+          "key": "avg_view_duration",
+          "value": 72,
+          "fmt": {
+            "it": "1:12",
+            "en": "1:12"
+          }
+        }
+      ],
+      "engagement": {
+        "value": 3.71,
+        "method": "views",
+        "fmt": {
+          "it": "3,7%",
+          "en": "3.7%"
+        }
+      },
+      "source": "YouTube Studio › Analytics › Modalità avanzata (10 nov – 9 dic)"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "headline": {
+        "key": "followers",
+        "value": 24570,
+        "fmt": {
+          "it": "24,6K",
+          "en": "24.6K"
+        }
+      },
+      "stats": [
+        {
+          "key": "reach",
+          "value": 663739,
+          "fmt": {
+            "it": "663,7K",
+            "en": "663.7K"
+          }
+        },
+        {
+          "key": "views",
+          "value": 1314617,
+          "fmt": {
+            "it": "1,3M",
+            "en": "1.3M"
+          }
+        },
+        {
+          "key": "interactions",
+          "value": 20643,
+          "fmt": {
+            "it": "20,6K",
+            "en": "20.6K"
+          }
+        }
+      ],
+      "engagement": {
+        "value": 3.11,
+        "method": "reach",
+        "fmt": {
+          "it": "3,1%",
+          "en": "3.1%"
+        }
+      },
+      "source": "Meta Business Suite › Insight › Panoramica (Facebook, ultimi 30 giorni)"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "headline": {
+        "key": "subscribers",
+        "value": 342,
+        "fmt": {
+          "it": "342",
+          "en": "342"
+        }
+      },
+      "stats": [],
+      "engagement": null,
+      "source": "t.me/amicojeko_news (pagina pubblica del canale)"
+    },
+    {
+      "id": "website",
+      "name": "paginegiappe.it",
+      "headline": {
+        "key": "active_users",
+        "value": 2751,
+        "fmt": {
+          "it": "2.751",
+          "en": "2,751"
+        }
+      },
+      "stats": [
+        {
+          "key": "views",
+          "value": 19872,
+          "fmt": {
+            "it": "19,9K",
+            "en": "19.9K"
+          }
+        },
+        {
+          "key": "avg_engagement_time",
+          "value": 93,
+          "fmt": {
+            "it": "1:33",
+            "en": "1:33"
+          }
+        }
+      ],
+      "engagement": null,
+      "source": "Google Analytics 4 › paginegiappe.it › Pagine e schermate (10 nov – 9 dic)"
+    }
+  ],
+  "audience": {
+    "instagram": {
+      "age": [
+        {
+          "range": "18-24",
+          "pct": 6.2,
+          "fmt": {
+            "it": "6%",
+            "en": "6%"
+          },
+          "w": 16.6
+        },
+        {
+          "range": "25-34",
+          "pct": 37.3,
+          "fmt": {
+            "it": "37%",
+            "en": "37%"
+          },
+          "w": 100.0
+        },
+        {
+          "range": "35-44",
+          "pct": 31.5,
+          "fmt": {
+            "it": "32%",
+            "en": "32%"
+          },
+          "w": 84.5
+        },
+        {
+          "range": "45-54",
+          "pct": 15.9,
+          "fmt": {
+            "it": "16%",
+            "en": "16%"
+          },
+          "w": 42.6
+        },
+        {
+          "range": "55-64",
+          "pct": 6.7,
+          "fmt": {
+            "it": "7%",
+            "en": "7%"
+          },
+          "w": 18.0
+        },
+        {
+          "range": "65+",
+          "pct": 2.4,
+          "fmt": {
+            "it": "2%",
+            "en": "2%"
+          },
+          "w": 6.4
+        }
+      ],
+      "gender": {
+        "women": {
+          "pct": 39.9,
+          "fmt": {
+            "it": "40%",
+            "en": "40%"
+          }
+        },
+        "men": {
+          "pct": 60.1,
+          "fmt": {
+            "it": "60%",
+            "en": "60%"
+          }
+        }
+      },
+      "countries": [
+        {
+          "code": "IT",
+          "name": {
+            "it": "Italia",
+            "en": "Italy"
+          },
+          "pct": 90.7,
+          "fmt": {
+            "it": "90,7%",
+            "en": "90.7%"
+          }
+        },
+        {
+          "code": "GB",
+          "name": {
+            "it": "Regno Unito",
+            "en": "United Kingdom"
+          },
+          "pct": 1.3,
+          "fmt": {
+            "it": "1,3%",
+            "en": "1.3%"
+          }
+        },
+        {
+          "code": "CH",
+          "name": {
+            "it": "Svizzera",
+            "en": "Switzerland"
+          },
+          "pct": 1.2,
+          "fmt": {
+            "it": "1,2%",
+            "en": "1.2%"
+          }
+        },
+        {
+          "code": "ES",
+          "name": {
+            "it": "Spagna",
+            "en": "Spain"
+          },
+          "pct": 1.1,
+          "fmt": {
+            "it": "1,1%",
+            "en": "1.1%"
+          }
+        },
+        {
+          "code": "DE",
+          "name": {
+            "it": "Germania",
+            "en": "Germany"
+          },
+          "pct": 0.9,
+          "fmt": {
+            "it": "0,9%",
+            "en": "0.9%"
+          }
+        }
+      ],
+      "cities": [
+        {
+          "name": "Roma",
+          "pct": 10.1,
+          "fmt": {
+            "it": "10,1%",
+            "en": "10.1%"
+          }
+        },
+        {
+          "name": "Milano",
+          "pct": 6.9,
+          "fmt": {
+            "it": "6,9%",
+            "en": "6.9%"
+          }
+        },
+        {
+          "name": "Torino",
+          "pct": 3.7,
+          "fmt": {
+            "it": "3,7%",
+            "en": "3.7%"
+          }
+        },
+        {
+          "name": "Bologna",
+          "pct": 2.0,
+          "fmt": {
+            "it": "2%",
+            "en": "2%"
+          }
+        },
+        {
+          "name": "Firenze",
+          "pct": 1.7,
+          "fmt": {
+            "it": "1,7%",
+            "en": "1.7%"
+          }
+        }
+      ]
+    },
+    "tiktok": {
+      "age": [
+        {
+          "range": "18-24",
+          "pct": 14.3,
+          "fmt": {
+            "it": "14%",
+            "en": "14%"
+          },
+          "w": 38.9
+        },
+        {
+          "range": "25-34",
+          "pct": 36.8,
+          "fmt": {
+            "it": "37%",
+            "en": "37%"
+          },
+          "w": 100.0
+        },
+        {
+          "range": "35-44",
+          "pct": 22.3,
+          "fmt": {
+            "it": "22%",
+            "en": "22%"
+          },
+          "w": 60.6
+        },
+        {
+          "range": "45-54",
+          "pct": 16.9,
+          "fmt": {
+            "it": "17%",
+            "en": "17%"
+          },
+          "w": 45.9
+        },
+        {
+          "range": "55+",
+          "pct": 9.7,
+          "fmt": {
+            "it": "10%",
+            "en": "10%"
+          },
+          "w": 26.4
+        }
+      ],
+      "gender": {
+        "women": {
+          "pct": 49.0,
+          "fmt": {
+            "it": "49%",
+            "en": "49%"
+          }
+        },
+        "men": {
+          "pct": 51.0,
+          "fmt": {
+            "it": "51%",
+            "en": "51%"
+          }
+        }
+      },
+      "countries": [
+        {
+          "code": "IT",
+          "name": {
+            "it": "Italia",
+            "en": "Italy"
+          },
+          "pct": 76.5,
+          "fmt": {
+            "it": "76,5%",
+            "en": "76.5%"
+          }
+        },
+        {
+          "code": "FR",
+          "name": {
+            "it": "Francia",
+            "en": "France"
+          },
+          "pct": 6.0,
+          "fmt": {
+            "it": "6%",
+            "en": "6%"
+          }
+        },
+        {
+          "code": "CH",
+          "name": {
+            "it": "Svizzera",
+            "en": "Switzerland"
+          },
+          "pct": 1.2,
+          "fmt": {
+            "it": "1,2%",
+            "en": "1.2%"
+          }
+        }
+      ]
+    },
+    "youtube": {
+      "age": [
+        {
+          "range": "13-17",
+          "pct": 2.9,
+          "fmt": {
+            "it": "3%",
+            "en": "3%"
+          },
+          "w": 8.0
+        },
+        {
+          "range": "18-24",
+          "pct": 10.5,
+          "fmt": {
+            "it": "10%",
+            "en": "10%"
+          },
+          "w": 28.8
+        },
+        {
+          "range": "25-34",
+          "pct": 36.4,
+          "fmt": {
+            "it": "36%",
+            "en": "36%"
+          },
+          "w": 100.0
+        },
+        {
+          "range": "35-44",
+          "pct": 23.4,
+          "fmt": {
+            "it": "23%",
+            "en": "23%"
+          },
+          "w": 64.3
+        },
+        {
+          "range": "45-54",
+          "pct": 13.7,
+          "fmt": {
+            "it": "14%",
+            "en": "14%"
+          },
+          "w": 37.6
+        },
+        {
+          "range": "55-64",
+          "pct": 8.6,
+          "fmt": {
+            "it": "9%",
+            "en": "9%"
+          },
+          "w": 23.6
+        },
+        {
+          "range": "65+",
+          "pct": 4.6,
+          "fmt": {
+            "it": "5%",
+            "en": "5%"
+          },
+          "w": 12.6
+        }
+      ],
+      "gender": {
+        "women": {
+          "pct": 19.9,
+          "fmt": {
+            "it": "20%",
+            "en": "20%"
+          }
+        },
+        "men": {
+          "pct": 80.0,
+          "fmt": {
+            "it": "80%",
+            "en": "80%"
+          }
+        }
+      },
+      "countries": [
+        {
+          "code": "IT",
+          "name": {
+            "it": "Italia",
+            "en": "Italy"
+          },
+          "pct": 88.6,
+          "fmt": {
+            "it": "88,6%",
+            "en": "88.6%"
+          }
+        },
+        {
+          "code": "CH",
+          "name": {
+            "it": "Svizzera",
+            "en": "Switzerland"
+          },
+          "pct": 1.3,
+          "fmt": {
+            "it": "1,3%",
+            "en": "1.3%"
+          }
+        },
+        {
+          "code": "DE",
+          "name": {
+            "it": "Germania",
+            "en": "Germany"
+          },
+          "pct": 1.1,
+          "fmt": {
+            "it": "1,1%",
+            "en": "1.1%"
+          }
+        },
+        {
+          "code": "GB",
+          "name": {
+            "it": "Regno Unito",
+            "en": "United Kingdom"
+          },
+          "pct": 0.6,
+          "fmt": {
+            "it": "0,6%",
+            "en": "0.6%"
+          }
+        },
+        {
+          "code": "ES",
+          "name": {
+            "it": "Spagna",
+            "en": "Spain"
+          },
+          "pct": 0.6,
+          "fmt": {
+            "it": "0,6%",
+            "en": "0.6%"
+          }
+        }
+      ]
+    },
+    "facebook": {
+      "age": [
+        {
+          "range": "18-24",
+          "pct": 0.4,
+          "fmt": {
+            "it": "0%",
+            "en": "0%"
+          },
+          "w": 1.3
+        },
+        {
+          "range": "25-34",
+          "pct": 13.4,
+          "fmt": {
+            "it": "13%",
+            "en": "13%"
+          },
+          "w": 44.8
+        },
+        {
+          "range": "35-44",
+          "pct": 29.9,
+          "fmt": {
+            "it": "30%",
+            "en": "30%"
+          },
+          "w": 100.0
+        },
+        {
+          "range": "45-54",
+          "pct": 28.4,
+          "fmt": {
+            "it": "28%",
+            "en": "28%"
+          },
+          "w": 95.0
+        },
+        {
+          "range": "55-64",
+          "pct": 18.6,
+          "fmt": {
+            "it": "19%",
+            "en": "19%"
+          },
+          "w": 62.2
+        },
+        {
+          "range": "65+",
+          "pct": 9.3,
+          "fmt": {
+            "it": "9%",
+            "en": "9%"
+          },
+          "w": 31.1
+        }
+      ],
+      "gender": {
+        "women": {
+          "pct": 44.9,
+          "fmt": {
+            "it": "45%",
+            "en": "45%"
+          }
+        },
+        "men": {
+          "pct": 55.1,
+          "fmt": {
+            "it": "55%",
+            "en": "55%"
+          }
+        }
+      },
+      "countries": [
+        {
+          "code": "IT",
+          "name": {
+            "it": "Italia",
+            "en": "Italy"
+          },
+          "pct": 90.5,
+          "fmt": {
+            "it": "90,5%",
+            "en": "90.5%"
+          }
+        },
+        {
+          "code": "CH",
+          "name": {
+            "it": "Svizzera",
+            "en": "Switzerland"
+          },
+          "pct": 1.1,
+          "fmt": {
+            "it": "1,1%",
+            "en": "1.1%"
+          }
+        },
+        {
+          "code": "GB",
+          "name": {
+            "it": "Regno Unito",
+            "en": "United Kingdom"
+          },
+          "pct": 1.0,
+          "fmt": {
+            "it": "1%",
+            "en": "1%"
+          }
+        },
+        {
+          "code": "DE",
+          "name": {
+            "it": "Germania",
+            "en": "Germany"
+          },
+          "pct": 0.9,
+          "fmt": {
+            "it": "0,9%",
+            "en": "0.9%"
+          }
+        },
+        {
+          "code": "ES",
+          "name": {
+            "it": "Spagna",
+            "en": "Spain"
+          },
+          "pct": 0.8,
+          "fmt": {
+            "it": "0,8%",
+            "en": "0.8%"
+          }
+        }
+      ],
+      "cities": [
+        {
+          "name": "Roma",
+          "pct": 7.7,
+          "fmt": {
+            "it": "7,7%",
+            "en": "7.7%"
+          }
+        },
+        {
+          "name": "Milano",
+          "pct": 3.1,
+          "fmt": {
+            "it": "3,1%",
+            "en": "3.1%"
+          }
+        },
+        {
+          "name": "Torino",
+          "pct": 2.2,
+          "fmt": {
+            "it": "2,2%",
+            "en": "2.2%"
+          }
+        },
+        {
+          "name": "Napoli",
+          "pct": 1.6,
+          "fmt": {
+            "it": "1,6%",
+            "en": "1.6%"
+          }
+        },
+        {
+          "name": "Genova",
+          "pct": 1.4,
+          "fmt": {
+            "it": "1,4%",
+            "en": "1.4%"
+          }
+        }
+      ]
+    }
+  },
+  "paginegiappe": {
+    "recipes": 105,
+    "ingredient_guides": 39,
+    "tool_guides": 17,
+    "shops": 199,
+    "articles": 26,
+    "since": 2020,
+    "source": "paginegiappe-knowledge.json (2026-12-08)"
+  },
+  "history_months": [
+    "2026-12"
+  ]
+}

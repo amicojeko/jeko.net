@@ -1,0 +1,8 @@
+# Collaborazioni passate (compaiono nella sezione "Collaborazioni" solo se la lista non è vuota).
+# Esempio:
+# - brand: Nome brand
+#   year: 2026
+#   url: https://www.instagram.com/p/...
+#   what: { it: "Video ricetta + articolo su Pagine Giappe", en: "Recipe video + article on Pagine Giappe" }
+#   result: { it: "...", en: "..." }   # facoltativo, solo numeri reali
+[]
