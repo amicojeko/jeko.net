@@ -12,6 +12,22 @@ il campo resta `null` e il sito non lo fa vedere.
 Lingua: italiano. Note e lezioni apprese: `note-piattaforme.md` (in questa cartella): leggile
 prima di iniziare e aggiornale alla fine se un'interfaccia è cambiata.
 
+## Cosa cambia e cosa no
+
+Questa skill aggiorna **solo i numeri**. Il sito resta com'è: stessa struttura, stessi testi,
+stesse sezioni, stesse metriche.
+
+- File che può scrivere: `data/snapshots/AAAA-MM.json` (nuovo) e `_data/kit.json` (rigenerato da
+  `scripts/kit.py build`, mai a mano). Fuori da git: `data/screenshots/`. Se un'interfaccia è
+  cambiata, anche `note-piattaforme.md` di questa skill.
+- Non tocca: template (`_layouts/`, `_includes/`), testi (`_data/i18n.yml`), CSS, foto,
+  collaborazioni, configurazione, script. Se pensi che serva cambiarli, **chiedi a Jeko** e
+  fermati: è un lavoro a parte, non l'aggiornamento mensile.
+- Niente metriche nuove: lo snapshot ha solo i campi di `_modello.json` (`kit.py check` rifiuta
+  i campi in più). Se una dashboard mostra un dato nuovo e interessante, segnalalo a Jeko.
+- Niente numeri inventati, stimati, ricordati dal mese prima o calcolati a mano: solo quello che
+  la dashboard mostra in quel momento, altrimenti `null`.
+
 ## Prima di iniziare
 
 1. **Ambiente.** Il progetto sta in WSL: `/home/jeko/Workspace/media_kit`. Se Claude Code gira su
@@ -95,7 +111,14 @@ percentuali che non sommano a ~100, paesi senza nome (lo script avvisa: aggiungi
 
 ## Pubblicazione
 
-Dopo l'OK:
+Dopo l'OK, prima di tutto controlla che siano cambiati solo i file dei numeri:
+
+```bash
+git status --porcelain   # ammessi solo: data/snapshots/AAAA-MM.json, _data/kit.json,
+                         # .claude/skills/aggiorna-media-kit/note-piattaforme.md
+```
+
+Se compare qualsiasi altro file, non pubblicare: mostralo a Jeko e chiedi.
 
 ```bash
 git add data/snapshots/AAAA-MM.json _data/kit.json
@@ -104,7 +127,7 @@ git push origin main   # GitHub Actions ricostruisce e pubblica jeko.net in 1-2 
 ```
 
 Poi controlla che l'azione "Pubblica su GitHub Pages" sia verde (`gh run list --limit 1`) e che
-jeko.net mostri la nuova data "Dati aggiornati al …". Aggiorna `note-piattaforme.md` con ogni
+jeko.net mostri la nuova data "Dati aggiornati al …" (l'anteprima di condivisione si aggiorna da sola: la descrizione usa i numeri di `_data/kit.json`). Aggiorna `note-piattaforme.md` con ogni
 novità sulle interfacce.
 
 ## Snapshot

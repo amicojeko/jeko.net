@@ -1,0 +1,19 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- assign pages = site.pages | where_exp: "p", "p.lang" -%}
+{%- for p in pages %}
+  <url>
+    <loc>{{ site.url }}{{ p.url }}</loc>
+    {%- if site.data.kit.updated.iso %}
+    <lastmod>{{ site.data.kit.updated.iso }}</lastmod>
+    {%- endif %}
+    <xhtml:link rel="alternate" hreflang="it" href="{{ site.url }}{{ p.alt_it }}"/>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}{{ p.alt_en }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ p.alt_it }}"/>
+  </url>
+{%- endfor %}
+</urlset>

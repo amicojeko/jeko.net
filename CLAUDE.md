@@ -17,6 +17,9 @@ e chiedi a Jeko: niente testi o numeri inventati.
   → `_data/kit.json` (derivati e formattati IT/EN). Mai scrivere a mano in `_data/kit.json`.
 - Foto: originali in `_sorgenti/foto/` (fuori da git) → `python3 scripts/photos.py` →
   `assets/photos/` + `_data/photos.yml` (alt, didascalie, credito, flag `hero`/`about` a mano).
+- Condivisione/SEO: meta Open Graph e Twitter in `_layouts/default.html`; la descrizione usa i numeri
+  di `_data/kit.json`; immagini `assets/brand/og-it.jpg`/`og-en.jpg` da `scripts/og/og.html`.
+  `sitemap.xml` e `robots.txt` nella radice.
 - Collaborazioni passate: `_data/collaborations.yml` (la sezione appare solo se non è vuota).
 - Brand: giallo `#ffdc06`, rosso `#f60000`; loghi in `assets/brand/` ricavati da
   `_sorgenti/logo/logo jeko verticale.svg`. Font: Dela Gothic One + Zen Kaku Gothic New.
@@ -29,6 +32,7 @@ bundle install                          # prima volta
 bundle exec jekyll serve --livereload   # anteprima su http://localhost:4000
 python3 scripts/kit.py build            # rigenera _data/kit.json dagli snapshot
 python3 scripts/photos.py               # rigenera le foto da _sorgenti/foto/
+python3 scripts/og.py                   # rigenera le immagini di condivisione (og-it/og-en.jpg)
 ```
 
 ## Aggiornamento mensile

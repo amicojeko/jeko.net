@@ -5,18 +5,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ t.meta_title }}</title>
-  <meta name="description" content="{{ t.meta_description }}">
-  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {%- assign days = k.window.days | default: 30 -%}
+  {%- if page.description_key -%}
+    {%- assign desc = t[page.description_key] -%}
+  {%- elsif k.totals.instagram_followers and k.totals.instagram_views -%}
+    {%- assign desc = t.share_description | replace: "%IGF%", k.totals.instagram_followers.fmt[page.lang] | replace: "%IGV%", k.totals.instagram_views.fmt[page.lang] | replace: "%DAYS%", days -%}
+  {%- else -%}
+    {%- assign desc = t.meta_description -%}
+  {%- endif -%}
+  {%- capture full_title %}{% if page.title %}{{ page.title }} · {% endif %}{{ t.meta_title }}{% endcapture -%}
+  {%- assign canon = site.url | append: page.url -%}
+  {%- assign share_img = site.url | append: '/assets/brand/og-' | append: page.lang | append: '.jpg' -%}
+  <title>{{ full_title }}</title>
+  <meta name="description" content="{{ desc | escape }}">
+  <meta name="author" content="{{ site.author | escape }}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{{ canon }}">
   <link rel="alternate" hreflang="it" href="{{ site.url }}{{ page.alt_it | default: '/' }}">
   <link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.alt_en | default: '/en/' }}">
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="{{ t.meta_title }}">
-  <meta property="og:description" content="{{ t.meta_description }}">
-  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta property="og:image" content="{{ site.url }}/assets/brand/og.png">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.alt_it | default: '/' }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jeko">
+  <meta property="og:title" content="{{ full_title | escape }}">
+  <meta property="og:description" content="{{ desc | escape }}">
+  <meta property="og:url" content="{{ canon }}">
+  <meta property="og:image" content="{{ share_img }}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ t.share_image_alt | escape }}">
   <meta property="og:locale" content="{% if page.lang == 'it' %}it_IT{% else %}en_GB{% endif %}">
+  <meta property="og:locale:alternate" content="{% if page.lang == 'it' %}en_GB{% else %}it_IT{% endif %}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ full_title | escape }}">
+  <meta name="twitter:description" content="{{ desc | escape }}">
+  <meta name="twitter:image" content="{{ share_img }}">
+  <meta name="twitter:image:alt" content="{{ t.share_image_alt | escape }}">
   <meta name="theme-color" content="#ffdc06">
   <link rel="icon" href="{{ '/assets/brand/favicon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/brand/apple-touch-icon.png' | relative_url }}">
@@ -25,7 +49,8 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Stefano Guglielmetti","alternateName":"Jeko","url":"{{ site.url }}","email":"mailto:{{ site.email }}","sameAs":[{% for s in site.social %}"{{ s[1].url }}"{% unless forloop.last %},{% endunless %}{% endfor %}]}
+  {"@context":"https://schema.org","@type":"ProfilePage","url":{{ canon | jsonify }},"name":{{ full_title | jsonify }},"description":{{ desc | jsonify }},"inLanguage":{{ page.lang | jsonify }},{% if k.updated.iso %}"dateModified":{{ k.updated.iso | jsonify }},{% endif %}
+   "mainEntity":{"@type":"Person","name":"Stefano Guglielmetti","alternateName":"Jeko","url":{{ site.url | append: '/' | jsonify }},"image":{{ site.url | append: '/assets/img/jeko-ritratto.webp' | jsonify }},"email":{{ site.email | prepend: 'mailto:' | jsonify }},"sameAs":[{% for s in site.social %}{{ s[1].url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}}
   </script>
 </head>
 <body>

@@ -7,6 +7,9 @@ it:
   other_lang: { code: en, label: EN, title: "English version" }
   meta_title: "Jeko · Media kit · cucina giapponese casalinga in italiano"
   meta_description: "Media kit di Stefano “Jeko” Guglielmetti, autore di Pagine Giappe: numeri aggiornati di Instagram, TikTok, YouTube, Facebook e paginegiappe.it, pubblico, formati di collaborazione e foto per la stampa."
+  share_description: "%IGF% follower e %IGV% visualizzazioni su Instagram negli ultimi %DAYS% giorni. Cucina casalinga giapponese spiegata in italiano: numeri, pubblico, collaborazioni e foto per la stampa."
+  share_image_alt: "Jeko, Stefano Guglielmetti: cucina casalinga giapponese, spiegata in italiano"
+  photos_description: "Foto di Jeko (Stefano Guglielmetti) in alta risoluzione, libere per articoli e materiali che parlano di lui o di Pagine Giappe."
   nav: { numbers: Numeri, audience: Pubblico, site: Pagine Giappe, formats: Collaborazioni, photos: Foto, contact: Contatti }
   hero:
     kicker: Media kit
@@ -128,6 +131,9 @@ en:
   other_lang: { code: it, label: IT, title: "Versione italiana" }
   meta_title: "Jeko · Media kit · Japanese home cooking in Italian"
   meta_description: "Media kit of Stefano “Jeko” Guglielmetti, creator of Pagine Giappe: up-to-date Instagram, TikTok, YouTube, Facebook and paginegiappe.it numbers, audience, collaboration formats and press photos."
+  share_description: "%IGF% Instagram followers and %IGV% views in the last %DAYS% days. Japanese home cooking explained in Italian: numbers, audience, collaborations and press photos."
+  share_image_alt: "Jeko, Stefano Guglielmetti: Japanese home cooking, explained in Italian"
+  photos_description: "High-resolution photos of Jeko (Stefano Guglielmetti), free to use in articles and material about him or Pagine Giappe."
   nav: { numbers: Numbers, audience: Audience, site: Pagine Giappe, formats: Work with me, photos: Photos, contact: Contact }
   hero:
     kicker: Media kit

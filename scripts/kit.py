@@ -128,6 +128,9 @@ def check(snap, path="snapshot"):
         if pid not in FIELDS:
             errors.append(f"piattaforma sconosciuta: {pid}")
             continue
+        extra = sorted(set(data) - set(FIELDS[pid]) - {"source", "notes"})
+        if extra:
+            errors.append(f"{pid}: campi non previsti {extra} (il kit non aggiunge metriche nuove)")
         for f in FIELDS[pid]:
             if f not in data:
                 warnings.append(f"{pid}.{f} assente (usa null se la dashboard non lo mostra)")
