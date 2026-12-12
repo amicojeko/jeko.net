@@ -19,7 +19,7 @@
           <a href="{{ ph.hires | relative_url }}"><img src="{{ ph.web_small | relative_url }}" width="{{ ph.w }}" height="{{ ph.h }}" alt="{{ ph.alt[L] }}" loading="lazy"></a>
           <figcaption>
             {% if ph.caption[L] %}{{ ph.caption[L] }}{% endif %}
-            <span class="dl"><a href="{{ ph.hires | relative_url }}" download>{{ t.photos.download }}</a> <span>{{ ph.hires_w }} × {{ ph.hires_h }} px</span> {% if ph.credit %}<span>{{ t.photos.credit }}: {{ ph.credit }}</span>{% endif %}</span>
+            <span class="dl"><a class="btn btn-ink" href="{{ ph.hires | relative_url }}" download="jeko-{{ ph.id }}.jpg"><span aria-hidden="true">↓</span> {{ t.photos.download }}</a> <span class="dl-meta"><span>{{ ph.hires_w }} × {{ ph.hires_h }} px</span> {% if ph.credit %}<span>{{ t.photos.credit }}: {{ ph.credit }}</span>{% endif %}</span></span>
           </figcaption>
         </figure>
       </li>

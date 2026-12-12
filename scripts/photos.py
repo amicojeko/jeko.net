@@ -5,7 +5,7 @@ Per ogni foto crea in assets/photos/:
   <id>-1600.jpg  versione web grande (lato lungo 1600 px)
   <id>-800.jpg   versione web piccola (lato lungo 800 px)
   <id>-thumb.jpg miniatura (lato lungo 600 px)
-  press/<id>.jpg alta risoluzione per la stampa (lato lungo max 3000 px)
+  press/<id>.jpg alta risoluzione per la stampa (risoluzione piena dell'originale)
 e lo zip assets/photos/jeko-foto-stampa.zip con tutte le alta risoluzione.
 
 Tutti i metadati EXIF (compresa la posizione GPS) vengono rimossi; l'orientamento viene applicato.
@@ -28,7 +28,7 @@ OUT = ROOT / "assets" / "photos"
 DATA = ROOT / "_data" / "photos.yml"
 EXT = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".webp"}
 SIZES = {"1600": 1600, "800": 800, "thumb": 600}
-PRESS_MAX = 3000
+PRESS_MAX = None  # None = nessun ridimensionamento: per la stampa serve il massimo
 DEFAULT_CREDIT = "Stefano Guglielmetti"
 
 
@@ -39,7 +39,8 @@ def slug(name):
 
 def save(im, path, long_edge, quality):
     im = im.copy()
-    im.thumbnail((long_edge, long_edge), Image.LANCZOS)
+    if long_edge:
+        im.thumbnail((long_edge, long_edge), Image.LANCZOS)
     path.parent.mkdir(parents=True, exist_ok=True)
     im.save(path, "JPEG", quality=quality, optimize=True, progressive=True)  # niente exif=
     return im.size
@@ -57,7 +58,7 @@ def main():
         w, h = save(im, OUT / f"{pid}-1600.jpg", SIZES["1600"], 84)
         save(im, OUT / f"{pid}-800.jpg", SIZES["800"], 82)
         tw, th = save(im, OUT / f"{pid}-thumb.jpg", SIZES["thumb"], 80)
-        hw, hh = save(im, OUT / "press" / f"{pid}.jpg", PRESS_MAX, 90)
+        hw, hh = save(im, OUT / "press" / f"{pid}.jpg", PRESS_MAX, 95)
         keep |= {f"{pid}-1600.jpg", f"{pid}-800.jpg", f"{pid}-thumb.jpg", f"press/{pid}.jpg"}
         prev = old.get(pid, {})
         entries.append({

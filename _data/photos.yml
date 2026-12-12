@@ -1,3 +1,86 @@
 # Generato da scripts/photos.py a partire da _sorgenti/foto/.
 # Puoi modificare a mano alt, didascalie, credito e i flag hero/about: lo script li conserva.
-[]
+- id: 01-show-cooking-gyoza
+  source: 01 show cooking gyoza.jpg
+  web: /assets/photos/01-show-cooking-gyoza-1600.jpg
+  web_small: /assets/photos/01-show-cooking-gyoza-800.jpg
+  thumb: /assets/photos/01-show-cooking-gyoza-thumb.jpg
+  hires: /assets/photos/press/01-show-cooking-gyoza.jpg
+  w: 1200
+  h: 1600
+  tw: 450
+  th: 600
+  hires_w: 1500
+  hires_h: 2000
+  alt:
+    it: Jeko sorride con un piatto di gyoza e le bacchette in mano, davanti al pubblico di uno show cooking
+    en: Jeko holds a plate of gyoza and chopsticks, smiling, in front of a show cooking audience
+  caption:
+    it: Show cooking di gyoza davanti al pubblico.
+    en: A gyoza show cooking in front of an audience.
+  credit: Stefano Guglielmetti
+  hero: false
+  about: false
+- id: 02-coltello-e-shiso
+  source: 02 coltello e shiso.jpg
+  web: /assets/photos/02-coltello-e-shiso-1600.jpg
+  web_small: /assets/photos/02-coltello-e-shiso-800.jpg
+  thumb: /assets/photos/02-coltello-e-shiso-thumb.jpg
+  hires: /assets/photos/press/02-coltello-e-shiso.jpg
+  w: 1200
+  h: 1600
+  tw: 450
+  th: 600
+  hires_w: 1500
+  hires_h: 2000
+  alt:
+    it: Jeko in giacca da cuoco giapponese mostra un coltello santoku accanto a un mazzo di shiso, in una festa all'aperto con un torii rosso sullo sfondo
+    en: Jeko in a Japanese chef's jacket shows a santoku knife next to a bunch of shiso, at an outdoor festival with a red torii in the background
+  caption:
+    it: Coltello giapponese e shiso fresco, pronti per lo show cooking.
+    en: Japanese knife and fresh shiso, ready for the show cooking.
+  credit: Stefano Guglielmetti
+  hero: false
+  about: false
+- id: 03-ripieno-gyoza
+  source: 03 ripieno gyoza.jpg
+  web: /assets/photos/03-ripieno-gyoza-1600.jpg
+  web_small: /assets/photos/03-ripieno-gyoza-800.jpg
+  thumb: /assets/photos/03-ripieno-gyoza-thumb.jpg
+  hires: /assets/photos/press/03-ripieno-gyoza.jpg
+  w: 1200
+  h: 1600
+  tw: 450
+  th: 600
+  hires_w: 1500
+  hires_h: 2000
+  alt:
+    it: Jeko mette il ripieno su un disco di pasta per gyoza, al tavolo di cucina con padella e ingredienti
+    en: Jeko spoons filling onto a gyoza wrapper at a cooking table with pan and ingredients
+  caption:
+    it: 'Il ripieno sul disco di pasta: si chiudono i gyoza.'
+    en: 'Filling on the wrapper: folding the gyoza.'
+  credit: Stefano Guglielmetti
+  hero: false
+  about: false
+- id: 04-impasto-a-mano
+  source: 04 impasto a mano.jpg
+  web: /assets/photos/04-impasto-a-mano-1600.jpg
+  web_small: /assets/photos/04-impasto-a-mano-800.jpg
+  thumb: /assets/photos/04-impasto-a-mano-thumb.jpg
+  hires: /assets/photos/press/04-impasto-a-mano.jpg
+  w: 1200
+  h: 1600
+  tw: 450
+  th: 600
+  hires_w: 1500
+  hires_h: 2000
+  alt:
+    it: Jeko modella a mano una pallina di impasto durante una dimostrazione di cucina
+    en: Jeko shapes a ball of dough by hand during a cooking demonstration
+  caption:
+    it: Lavorazione a mano durante una dimostrazione.
+    en: Shaping by hand during a demonstration.
+  credit: Stefano Guglielmetti
+  hero: false
+  about: false
